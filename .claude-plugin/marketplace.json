@@ -1,0 +1,14 @@
+{
+  "name": "roblox-vfx-skill",
+  "description": "Roblox VFX skill for Claude",
+  "owner": {
+    "name": "Roblox VFX Skill contributors"
+  },
+  "plugins": [
+    {
+      "name": "roblox-vfx",
+      "source": ".",
+      "description": "Teaches Claude to design, build and check anime-style Roblox VFX: slashes, hits, beams, auras, reveals and impact frames. Includes a Luau VFX player, 125 tintable textures and six examples."
+    }
+  ]
+}
