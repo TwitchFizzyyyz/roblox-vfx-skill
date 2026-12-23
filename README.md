@@ -23,7 +23,7 @@ Most AI-made VFX looks bad because the AI never sees it. This skill makes Claude
 ## Install for Claude Code
 
 ```
-claude plugin marketplace add YOUR-USERNAME/roblox-vfx-skill
+claude plugin marketplace add TwitchFizzyyyz/roblox-vfx-skill
 claude plugin install roblox-vfx@roblox-vfx-skill
 ```
 
